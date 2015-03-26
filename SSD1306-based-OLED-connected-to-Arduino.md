@@ -4,6 +4,8 @@ A few weeks ago i bought one of these cheap "I2C OLED 0.96 inch displays" on eBa
 <img src="http://s4.postimg.org/h4yfz18z1/ssd1306.jpg" alt="OLED connected to Arduino" height=300>
 <img src="http://s22.postimg.org/admgtxia9/ssd13006_back.jpg" alt="Back side of OLED" height=300>
 
+Although it was sold as an I2C display, it turned out that it operates as an SPI device as default. If you look at the back side, you can see that it is in "4SPI" mode. I2C operation will be researched in another post later.
+
 ## Specification
   * Display technology: OLED
   * Size: 0.96"
@@ -11,7 +13,6 @@ A few weeks ago i bought one of these cheap "I2C OLED 0.96 inch displays" on eBa
   * Protocol: SPI
   * Chipset: SSD1306
   
-Although it was sold as an I2C display, it turned out that it operates as an SPI device as default. If you look at the back side, you can see that it is in "4SPI" mode.
   
 ## PIN name confusion
 The display has the following pins: GND, VCC, D0, D1, RES, DC, CS. Since pin names are often named differently, i will give an overview of commonly used names for refernce:
