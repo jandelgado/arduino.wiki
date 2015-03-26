@@ -30,12 +30,14 @@ The display has the following pins: GND, VCC, D0, D1, RES, DC, CS. Since pin nam
 
 ## Working sketches
 ### Adafruit
-Wiring for sketch:
+ * Wiring for sketch:
+ * Sketch
 
 ### u8g
-Wiring for sketch:
+ * Wiring for sketch:
+ * Sketch
 
 ### Smart Components sketch
  * Wiring for sketch:
- * [http://smart-prototyping.com/OLED-0.96inch-12864-display-module-blue.html](Visit homepage)
+ * [Visit homepage](http://smart-prototyping.com/OLED-0.96inch-12864-display-module-blue.html)
  * The sketch can be found on this side: [Smart Componets OLED sketch](http://smart-prototyping.com/image/data/2_components/Arduino/100952%20OLED%200.96inch%2012864%20display%20module%20blue/OELD.txt)
