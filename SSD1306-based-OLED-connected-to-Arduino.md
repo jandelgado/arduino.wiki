@@ -1,4 +1,3 @@
-# SSD1306 based OLED connected to Arduino
 A few weeks ago i bought one of these cheap "I2C OLED 0.96 inch displays" on eBay. Since it took me a while to get it up and running, i want to share my insights to you. I will give three example sketches, each using a different library (Adafruit, u8g and hobby components).
 
 ## This is how the display looks like
