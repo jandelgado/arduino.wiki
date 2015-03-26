@@ -1,4 +1,4 @@
-A few weeks ago i bought one of these cheap "I2C OLED 0.96 inch displays" on eBay. Since it took me a while to get it up and running, i want to share my insights to you. I will give three example sketches, each using a different library (Adafruit, u8g and hobby components).
+A few weeks ago I bought two of these cheap "I2C OLED 0.96 inch displays" on eBay. Since it took me a while to get them up and running, i want to share my findings with you. I will give three example sketches, each using a different library (Adafruit, u8g and hobby components).
 
 ## This is how the display looks like
 <img src="http://s4.postimg.org/h4yfz18z1/ssd1306.jpg" alt="OLED connected to Arduino" height=300>
@@ -12,22 +12,28 @@ Although it was sold as an I2C display, it turned out that it operates as an SPI
   * Resolution: 128x64
   * Protocol: SPI
   * Chipset: SSD1306
+  * Power supply range: 3V-5V
   
   
 ## PIN name confusion
 The display has the following pins: GND, VCC, D0, D1, RES, DC, CS. Since pin names are often named differently, i will give an overview of commonly used names for refernce:
 
-| Pin  | Alternate Names |Description|
-|------|:---------------:|----------:|
-| VCC  |                 |           |
-| GND  |                 |           |
-| D0   | SCL,CLK,SCK     |           |
-| D1   | SDA,MOSI        |  |
-| RES  | RST,RESET       |  |
-| DC   | A0              |  |       
+| Pin  | Alternate Names |Description  |
+|------|:---------------:|------------:|
+| VCC  |                 |Power supply |
+| GND  |                 |Ground       |
+| D0   | SCL,CLK,SCK     |Clock        |
+| D1   | SDA,MOSI        |Data         |
+| RES  | RST,RESET       |Rest         |
+| DC   | A0              |Data/Command |       
+| CS   |                 |Chip Select  |       
 
 ## Working sketches
-I got the display working with three different libraries:
-  * Adafruit
-  * u8g
-  * hobby components 
+### Adafruit
+Wiring for sketch:
+
+### u8g
+Wiring for sketch:
+
+### hobby components library
+Wiring for sketch:
