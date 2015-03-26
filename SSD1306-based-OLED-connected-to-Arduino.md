@@ -1,4 +1,4 @@
-A few weeks ago I bought two of these cheap "I2C OLED 0.96 inch displays" on eBay. Since it took me a while to get them up and running, i want to share my findings with you. I will give three example sketches, each using a different library (Adafruit, u8g and hobby components).
+A few weeks ago I bought two of these cheap "I2C OLED 0.96 inch displays" on eBay. Since it took me a while to get them up and running, i want to share my findings with you. I will give three example sketches, each using a different library (Adafruit, u8g and smart components).
 
 ## This is how the display looks like
 <img src="http://s4.postimg.org/h4yfz18z1/ssd1306.jpg" alt="OLED connected to Arduino" height=300>
@@ -35,5 +35,7 @@ Wiring for sketch:
 ### u8g
 Wiring for sketch:
 
-### hobby components library
-Wiring for sketch:
+### Smart Components sketch
+ * Wiring for sketch:
+ * [http://smart-prototyping.com/OLED-0.96inch-12864-display-module-blue.html](Visit homepage)
+ * The sketch can be found on this side: [Smart Componets OLED sketch](http://smart-prototyping.com/image/data/2_components/Arduino/100952%20OLED%200.96inch%2012864%20display%20module%20blue/OELD.txt)
