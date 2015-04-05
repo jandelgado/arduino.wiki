@@ -40,7 +40,8 @@ Wiring used in the Sketch:
 |RES     | 10|
 
 * Sketch: 
-### Sketch unsing u8g
+
+### Sketch using u8g
 The sketch uses the same wiring as in the Adafruit example.
 * Sketch:
 
