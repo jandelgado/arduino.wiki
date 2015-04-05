@@ -28,15 +28,32 @@ The display has the following pins: GND, VCC, D0, D1, RES, DC, CS. Since pin nam
 | CS   |                 |Chip Select  |       
 
 ## Working sketches
-### Adafruit
- * Wiring for sketch:
- * Sketch
+### Sketch using Adafruit library
+Wiring used in the Sketch:
 
-### u8g
- * Wiring for sketch:
- * Sketch
+|Display | Arduino Pin|
+|------- | -----------|
+|D0      | 12|
+|D1      | 11|
+|CS      | 8|
+|DC      | 9|
+|RES     | 10|
+
+* Sketch: 
+### Sketch unsing u8g
+The sketch uses the same wiring as in the Adafruit example.
+* Sketch:
 
 ### Smart Components sketch
- * Wiring for sketch:
+Wiring for sketch:
+
+|Display | Arduino Pin|
+|------- | -----------|
+|D0      | 10|
+|D1      | 9|
+|CS      | GND|
+|DC      | 11|
+|RES     | 13|
+
  * [Visit homepage](http://smart-prototyping.com/OLED-0.96inch-12864-display-module-blue.html)
  * The sketch can be found on this side: [Smart Componets OLED sketch](http://smart-prototyping.com/image/data/2_components/Arduino/100952%20OLED%200.96inch%2012864%20display%20module%20blue/OELD.txt)
