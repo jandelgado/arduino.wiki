@@ -39,11 +39,11 @@ Wiring used in the Sketch:
 |DC      | 9|
 |RES     | 10|
 
-* Sketch: 
+* Sketch: https://github.com/pacodelgado/arduino/tree/master/ssd1306_sample_adafruit
 
 ### Sketch using u8g
 The sketch uses the same wiring as in the Adafruit example.
-* Sketch:
+* Sketch: https://github.com/pacodelgado/arduino/tree/master/ssd1306_sample_u8g
 
 ### Smart Components sketch
 Wiring for sketch:
