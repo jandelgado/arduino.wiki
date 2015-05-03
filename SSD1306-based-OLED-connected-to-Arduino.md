@@ -40,7 +40,8 @@ Wiring used in the Sketch:
 |RES     | 10|
 
 * Sketch: https://github.com/pacodelgado/arduino/tree/master/ssd1306_sample_adafruit
-* Libraries: https://github.com/adafruit/Adafruit_SSD1306, https://github.com/adafruit/Adafruit-GFX-Library
+* Libraries: https://github.com/adafruit/Adafruit_SSD1306 and https://github.com/adafruit/Adafruit-GFX-Library
+
 ### Sketch using u8g
 The sketch uses the same wiring as in the Adafruit example.
 * Sketch: https://github.com/pacodelgado/arduino/tree/master/ssd1306_sample_u8g
