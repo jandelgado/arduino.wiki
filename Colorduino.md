@@ -2,3 +2,11 @@ The Colorduino (http://iteastudio.com) is a RGB matrix driver platform with an A
 
 ## How to mount the RGB matrix
 Position the pin labeled with "1" of the RGB matrix on the connector labeled "BLUE", pin 1.
+
+## How to connect the FTDI232 Adapter
+The connection schema is as follows:
+ * RX -> TX
+ * TX -> RX
+ * 
+ * GND -> GND
+ * VDD -> VCC (5V)
