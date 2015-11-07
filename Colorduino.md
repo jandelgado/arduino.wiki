@@ -5,8 +5,11 @@ Position the pin labeled with "1" of the RGB matrix on the connector labeled "BL
 
 ## How to connect the FTDI232 Adapter
 The connection schema is as follows:
- * RX -> TX
- * TX -> RX
- * 
- * GND -> GND
- * VDD -> VCC (5V)
+
+FTDI232  | Colorduino
+--- | -------------
+RX  | TX
+TX  | RX
+DTR | DTR
+GND | GND
+VCC | VDD (5V)
