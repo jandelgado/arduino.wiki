@@ -13,3 +13,9 @@ TX  | RX
 DTR | DTR
 GND | GND
 VCC | VDD (5V)
+
+## Arduino IDE
+ * Select "Arduino Duemilanove or Diecimilia" as Board
+ * Select Atmega 328 processor
+ * Select correct serial port
+
