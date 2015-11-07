@@ -1,7 +1,7 @@
 A few weeks ago I bought two of these cheap "I2C OLED 0.96 inch displays" on eBay. Since it took me a while to get them up and running, i want to share my findings with you. I will give three example sketches, each using a different library (Adafruit, u8g and smart components).
 
 ## This is how the display looks like
-<img src="https://github.com/pacodelgado/arduino/blob/master/images/ssd13006.jpg" alt="OLED connected to Arduino" height=300>
+<img src="https://github.com/pacodelgado/arduino/blob/master/images/ssd1306.jpg" alt="OLED connected to Arduino" height=300>
 <img src="https://github.com/pacodelgado/arduino/blob/master/images/ssd13006_back.jpg" alt="Back side of OLED" height=300>
 
 Although it was sold as an I2C display, it turned out that it operates as an SPI device by default. If you look at the back side, you can see that it is in 4-wire [SPI](http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus) mode. I2C operation will be researched in another post later.
