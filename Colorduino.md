@@ -1,7 +1,7 @@
 The Colorduino (http://iteastudio.com) is a RGB matrix driver platform with an Atmega 328P. You can connect those nice big 8x8 RGB led matrices to it (common anode). The Colorduino has no USB connector, just a serial connector. That's why we need an USB-to-Serial adapter like an [FTDI232](https://github.com/pacodelgado/arduino/wiki/FTDI232-USB-to-Serial-converter) board for a connection to the computer.
 
-<img src="https://github.com/pacodelgado/arduino/blob/master/images/colorduino.jpg" alt="Colorduino" height=300>
-<img src="https://github.com/pacodelgado/arduino/blob/master/images/led_matrix_rgb.jpg" alt="Colordunio with mounted 8x8 RGB matrix" height=300>
+<img src="https://github.com/pacodelgado/arduino/blob/master/images/colorduino.JPG" alt="Colorduino" height=300>
+<img src="https://github.com/pacodelgado/arduino/blob/master/images/led_matrix_rgb.JPG" alt="Colordunio with mounted 8x8 RGB matrix" height=300>
 
 ## How to mount the RGB matrix
 Position the pin labeled with "1" of the RGB matrix on the connector labeled "BLUE", pin 1.
