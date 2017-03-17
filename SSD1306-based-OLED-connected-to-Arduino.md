@@ -1,5 +1,7 @@
 A few weeks ago I bought two of these cheap "I2C OLED 0.96 inch displays" on eBay. Since it took me a while to get them up and running, i want to share my findings with you. I will give three example sketches, each using a different library (Adafruit, u8g and smart components).
 
+[Go here if you want to connect the SSD1306 to an ESP8266](https://github.com/jandelgado/NodeMCU/wiki/SSD1306-based-OLED-connected-to-ESP8266).
+
 ## This is how the display looks like
 <img src="https://github.com/pacodelgado/arduino/blob/master/images/ssd1306.jpg" alt="OLED connected to Arduino" height=300>
 <img src="https://github.com/pacodelgado/arduino/blob/master/images/ssd13006_back.jpg" alt="Back side of OLED" height=300>
