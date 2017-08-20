@@ -22,3 +22,14 @@ VCC | VDD (5V)
  * Select Atmega 328 processor
  * Select correct serial port
 
+## Library
+I had success getting the Colorduino run with [lincomatics Colorduino library](https://github.com/lincomatic/Colorduino). 
+
+## White balance
+In order to display colors correctly, you have to do some kind of white balance. In lincomatics library, this is done with the `Colorduino.SetWhiteBal()` API. It involves some fiddling with finding the right values for, red green and blue correction, which can be challenging (my Colorduino  still displays colors a bit greenish).
+
+This example show turning all LEDs to white (RGB 0xffffff) without any white balance in effect:
+tbd
+
+## Example
+tbd
